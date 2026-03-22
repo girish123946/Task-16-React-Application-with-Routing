@@ -1,0 +1,81 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #0f0f0f, #1a1a1a);
+  color: white;
+}
+
+/* NAVBAR */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #000;
+}
+
+.nav h2 {
+  color: orange;
+}
+
+.nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: orange;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  background: url('https://source.unsplash.com/1600x400/?restaurant,food') center/cover;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD BASE */
+.card {
+  background: #222;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+}
+
+/* SEARCH BAR */
+.search {
+  width: 80%;
+  max-width: 500px;
+  margin: 20px auto;
+  display: block;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
